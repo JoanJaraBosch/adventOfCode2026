@@ -1,5 +1,3 @@
-import math
-
 dictionary = {}
 with open("input/day1.txt", "r", encoding="utf-8") as f:
     for linea in f:
